@@ -1,0 +1,372 @@
+/* ===========================
+   RESET & BASE
+   =========================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --blue-dark:   #1e3a6e;
+  --blue-mid:    #2d5ba8;
+  --blue-light:  #d6e4f7;
+  --blue-accent: #4a7fc1;
+  --white:       #ffffff;
+  --gray-light:  #f0f4fb;
+  --text-dark:   #1a2744;
+  --text-body:   #2c3e60;
+  --text-muted:  #5a6f96;
+}
+
+html {
+  font-size: 14px;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background: var(--gray-light);
+  color: var(--text-body);
+  min-height: 100vh;
+  padding: 24px 16px;
+}
+
+/* ===========================
+   CV WRAPPER
+   =========================== */
+header,
+main.cv-body {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* ===========================
+   HEADER
+   =========================== */
+.cv-header {
+  background: var(--blue-dark);
+  color: var(--white);
+  padding: 28px 36px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 6px 6px 0 0;
+  max-width: 960px;
+  margin: 0 auto 0;
+}
+
+.header-left {
+  flex: 1;
+}
+
+.name {
+  font-family: 'Raleway', sans-serif;
+  font-size: 2.4rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--white);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.title {
+  font-family: 'Raleway', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  color: var(--blue-light);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.header-line {
+  width: 80px;
+  height: 3px;
+  background: var(--blue-accent);
+  border-radius: 2px;
+}
+
+/* Foto de perfil */
+.avatar-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px solid var(--blue-light);
+  object-fit: cover;
+  object-position: center top;
+  flex-shrink: 0;
+  display: block;
+}
+
+/* ===========================
+   TWO-COLUMN BODY
+   =========================== */
+.cv-body {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  background: var(--white);
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0 4px 24px rgba(30,58,110,0.10);
+  overflow: hidden;
+}
+
+/* ===========================
+   COLUMNS
+   =========================== */
+.col-left {
+  padding: 28px 30px 32px 36px;
+  border-right: 1px solid var(--blue-light);
+}
+
+.col-right {
+  padding: 28px 28px 32px 26px;
+  background: var(--gray-light);
+}
+
+/* ===========================
+   SECTIONS
+   =========================== */
+.section {
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-family: 'Raleway', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--blue-dark);
+  border-bottom: 2px solid var(--blue-mid);
+  padding-bottom: 5px;
+  margin-bottom: 14px;
+}
+
+/* ===========================
+   JOBS
+   =========================== */
+.job {
+  margin-bottom: 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px dashed var(--blue-light);
+}
+
+.job:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.job-role {
+  font-family: 'Raleway', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--blue-mid);
+  margin-bottom: 2px;
+}
+
+.job-subtitle {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--blue-accent);
+  margin-bottom: 1px;
+}
+
+.job-company {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 8px;
+}
+
+.job ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.job ul li {
+  font-size: 0.82rem;
+  color: var(--text-body);
+  line-height: 1.55;
+  padding-left: 14px;
+  position: relative;
+  margin-bottom: 4px;
+}
+
+.job ul li::before {
+  content: "•";
+  color: var(--blue-accent);
+  position: absolute;
+  left: 0;
+  font-size: 0.9rem;
+}
+
+/* ===========================
+   RIGHT COLUMN ITEMS
+   =========================== */
+.perfil-text {
+  font-size: 0.82rem;
+  line-height: 1.65;
+  color: var(--text-body);
+  font-style: italic;
+  text-align: center;
+}
+
+.obj-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.obj-list li {
+  font-size: 0.82rem;
+  color: var(--text-body);
+  line-height: 1.55;
+  padding-left: 14px;
+  position: relative;
+  margin-bottom: 6px;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.obj-list li::before {
+  content: "•";
+  color: var(--blue-accent);
+  position: absolute;
+  left: 0;
+}
+
+.skills-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.skills-list li {
+  font-size: 0.82rem;
+  color: var(--text-body);
+  line-height: 1.55;
+  padding-left: 14px;
+  position: relative;
+  margin-bottom: 5px;
+  font-style: italic;
+}
+
+.skills-list li::before {
+  content: "•";
+  color: var(--blue-accent);
+  position: absolute;
+  left: 0;
+}
+
+/* Courses */
+.course {
+  margin-bottom: 10px;
+}
+
+.course-name {
+  font-family: 'Raleway', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  line-height: 1.3;
+}
+
+.course-inst {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-top: 1px;
+}
+
+/* Idiomas */
+.idioma {
+  font-size: 0.82rem;
+  color: var(--text-body);
+  font-style: italic;
+  text-align: center;
+}
+
+/* Education */
+.edu {
+  margin-bottom: 14px;
+}
+
+.edu-name {
+  font-family: 'Raleway', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  line-height: 1.3;
+}
+
+.edu-inst {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-top: 2px;
+}
+
+.edu-detail {
+  font-size: 0.78rem;
+  color: var(--text-body);
+  margin-top: 2px;
+}
+
+/* ===========================
+   PRINT STYLES
+   =========================== */
+@media print {
+  body {
+    background: white;
+    padding: 0;
+  }
+
+  .cv-header {
+    border-radius: 0;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .cv-body {
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .col-right {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+/* ===========================
+   RESPONSIVE
+   =========================== */
+@media (max-width: 700px) {
+  .cv-body {
+    grid-template-columns: 1fr;
+  }
+
+  .col-left {
+    border-right: none;
+    border-bottom: 2px solid var(--blue-light);
+    padding: 20px 18px;
+  }
+
+  .col-right {
+    padding: 20px 18px;
+  }
+
+  .cv-header {
+    padding: 20px 18px;
+    border-radius: 0;
+  }
+
+  .name {
+    font-size: 1.7rem;
+  }
+}
